@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tattoos | SHEBAS'S TATTOO ARTIST</title>
+
+  <link rel="icon" href="img/favicon.png" type="image/png">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700;800&family=Oswald:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- NAVBAR (igual que las otras páginas) -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">SHEBAS'S TATTOO ARTIST</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-center">
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">About us</a></li>
+        <li class="nav-item"><a class="nav-link active" href="tatuajes.html">Tattoo's</a></li>
+        <li class="nav-item"><a class="nav-link" href="tienda.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contact</a></li>
+      </ul>
+
+      <div class="social-icons d-flex align-items-center ms-lg-4 mt-3 mt-lg-0">
+        <a href="https://www.instagram.com/shivasarty?igsh=ZzRxdXVjb3FrMDU2" class="social-link"><i class="bi bi-instagram"></i></a>
+        <a href="https://www.facebook.com/share/1ChPd5ytzy/" class="social-link"><i class="bi bi-facebook"></i></a>
+        <a href="https://www.tiktok.com/@shebashs?_r=1&_t=ZS-96DfRdppErB" class="social-link"><i class="bi bi-tiktok"></i></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<!-- HERO -->
+
+<section id="tattoos-hero" class="redes-section d-flex align-items-center py-5 mt-5">
+  <div class="container text-center text-white">
+    <h1 class="display-3 fw-bold">Our Work</h1>
+    <p class="lead">Explore our tattoo styles and designs</p>
+  </div>
+</section>
+
+<!-- FILTROS (opcional pero pro) -->
+<section class="py-4 text-center tattoos-filters-section">
+  <div class="container">
+    <div class="filters d-flex justify-content-center gap-3 flex-wrap">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="Available Designs">Available Designs</button>
+      <button class="filter-btn" data-filter="blackwork">Blackwork</button>
+      <button class="filter-btn" data-filter="lettering">Lettering</button>
+      <button class="filter-btn" data-filter="minimal">Minimal</button>
+      <button class="filter-btn" data-filter="dotwork">Dotwork</button>
+      <button class="filter-btn" data-filter="realism">Realism</button>
+      <button class="filter-btn" data-filter="fine-line">Fine Line</button>
+    </div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section class="tattoos-gallery py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="Available Designs">
+        <div class="gallery-card">
+          <img src="img/AD1.jpeg" class="img-fluid" alt="Available Designs tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Available Designs</span>
+            <h3>Dark Tones</h3>
+            <p>Unique designs, bold styles, ready to ink.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="Available Designs">
+        <div class="gallery-card">
+          <img src="img/AD2.jpeg" class="img-fluid" alt="Available Designs tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Available Designs</span>
+            <h3>Dark Tones</h3>
+            <p>Unique designs, bold styles, ready to ink.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="Available Designs">
+        <div class="gallery-card">
+          <img src="img/AD3.jpeg" class="img-fluid" alt="Available Designs tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Available Designs</span>
+            <h3>Dark Tones</h3>
+            <p>Unique designs, bold styles, ready to ink.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="Available Designs">
+        <div class="gallery-card">
+          <img src="img/AD4.png" class="img-fluid" alt="Available Designs tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Available Designs</span>
+            <h3>Dark Tones</h3>
+            <p>Unique designs, bold styles, ready to ink.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="blackwork">
+        <div class="gallery-card">
+          <img src="img/img3.PNG" class="img-fluid" alt="Blackwork tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Blackwork</span>
+            <h3>Bold Contrast</h3>
+            <p>Strong lines, dark composition, clean execution.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="blackwork">
+        <div class="gallery-card">
+          <img src="img/D3.jpeg" class="img-fluid" alt="Blackwork tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Blackwork</span>
+            <h3>Bold Contrast</h3>
+            <p>Strong lines, dark composition, clean execution.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="blackwork">
+        <div class="gallery-card">
+          <img src="img/D8.jpeg" class="img-fluid" alt="Blackwork tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Blackwork</span>
+            <h3>Bold Contrast</h3>
+            <p>Strong lines, dark composition, clean execution.</p>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="lettering">
+        <div class="gallery-card">
+          <img src="img/img12.jpeg" class="img-fluid" alt="Lettering tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Lettering</span>
+            <h3>Personal Words</h3>
+            <p>Elegant script and meaningful text-based pieces.</p>
+          </div>
+        </div>
+      </div>
+
+     <div class="col-md-6 col-lg-4 gallery-item" data-category="lettering">
+        <div class="gallery-card">
+          <img src="img/D6.jpeg" class="img-fluid" alt="Lettering tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Lettering</span>
+            <h3>Personal Words</h3>
+            <p>Elegant script and meaningful text-based pieces.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="blackwork">
+        <div class="gallery-card">
+          <img src="img/img4.png" class="img-fluid" alt="Blackwork tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Blackwork</span>
+            <h3>Bold Contrast</h3>
+            <p>Strong lines, dark composition, clean execution.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="realism">
+        <div class="gallery-card">
+          <img src="img/log3.jpeg" class="img-fluid" alt="Realism tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Realism</span>
+            <h3>Depth & Detail</h3>
+            <p>Textures, shadow, and lifelike composition.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="blackwork">
+        <div class="gallery-card">
+          <img src="img/img8.png" class="img-fluid" alt="Blackwork tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Blackwork</span>
+            <h3>Bold Contrast</h3>
+            <p>Strong lines, dark composition, clean execution.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="minimal">
+        <div class="gallery-card">
+          <img src="img/img2.PNG" class="img-fluid" alt="Minimal tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Minimal</span>
+            <h3>Clean Simplicity</h3>
+            <p>Subtle lines with refined visual impact.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="minimal">
+        <div class="gallery-card">
+          <img src="img/D1.jpeg" class="img-fluid" alt="Minimal tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Minimal</span>
+            <h3>Clean Simplicity</h3>
+            <p>Subtle lines with refined visual impact.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="blackwork">
+        <div class="gallery-card">
+          <img src="img/img10.jpeg" class="img-fluid" alt="Blackwork tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Blackwork</span>
+            <h3>Bold Contrast</h3>
+            <p>Strong lines, dark composition, clean execution.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="minimal">
+        <div class="gallery-card">
+          <img src="img/img9.png" class="img-fluid" alt="Minimal tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Minimal</span>
+            <h3>Clean Simplicity</h3>
+            <p>Subtle lines with refined visual impact.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="fine-line">
+        <div class="gallery-card">
+          <img src="img/img1.PNG" class="img-fluid" alt="Fine line tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Fine Line</span>
+            <h3>Soft Precision</h3>
+            <p>Delicate strokes with elegant structure.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="dotwork">
+        <div class="gallery-card">
+          <img src="img/img11.jpeg" class="img-fluid" alt="Dotwork tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Dotwork</span>
+            <h3>Precision in Dots</h3>
+            <p>Pattern, patience, and handcrafted detail.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="minimal">
+        <div class="gallery-card">
+          <img src="img/img5.png" class="img-fluid" alt="Minimal tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Minimal</span>
+            <h3>Clean Simplicity</h3>
+            <p>Subtle lines with refined visual impact.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="fine-line">
+        <div class="gallery-card">
+          <img src="img/img7.png" class="img-fluid" alt="Fine line tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Fine Line</span>
+            <h3>Soft Precision</h3>
+            <p>Delicate strokes with elegant structure.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="dotwork">
+        <div class="gallery-card">
+          <img src="img/img6.png" class="img-fluid" alt="Dotwork tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Dotwork</span>
+            <h3>Precision in Dots</h3>
+            <p>Pattern, patience, and handcrafted detail.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="dotwork">
+        <div class="gallery-card">
+          <img src="img/D2.jpeg" class="img-fluid" alt="Dotwork tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Dotwork</span>
+            <h3>Precision in Dots</h3>
+            <p>Pattern, patience, and handcrafted detail.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="dotwork">
+        <div class="gallery-card">
+          <img src="img/D4.jpeg" class="img-fluid" alt="Dotwork tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Dotwork</span>
+            <h3>Precision in Dots</h3>
+            <p>Pattern, patience, and handcrafted detail.</p>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="dotwork">
+        <div class="gallery-card">
+          <img src="img/D5.jpeg" class="img-fluid" alt="Dotwork tattoo">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Dotwork</span>
+            <h3>Precision in Dots</h3>
+            <p>Pattern, patience, and handcrafted detail.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+</main>
+
+   <!-- REDES / CONTACTO -->
+  <section id="contredes" class="redes-section d-flex align-items-center">
+  <div class="container text-center">
+    <h2 class="mb-4 text-white">Follow us</h2>
+    <p>Email: stattoo978@gmail.com</p>
+    <div class="social-icons d-flex justify-content-center gap-4">
+      <a href="https://www.instagram.com/shivasarty?igsh=ZzRxdXVjb3FrMDU2" class="social-link"><i class="bi bi-instagram"></i></a>
+      <a href="https://www.facebook.com/share/1ChPd5ytzy/" class="social-link"><i class="bi bi-facebook"></i></a>
+      <a href="https://www.tiktok.com/@shebashs?_r=1&_t=ZS-96DfRdppErB" class="social-link"><i class="bi bi-tiktok"></i></a>
+    </div>
+
+  </div>
+</section>
+
+  </main>
+
+  <a 
+    href="https://wa.me/16127436726" 
+    class="whatsapp" 
+    target="_blank" 
+    rel="noopener noreferrer"
+    aria-label="Contact us on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">© 2026 SHEBAS'S TATTOO ARTIST</p>
+  </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
